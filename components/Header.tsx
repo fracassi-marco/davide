@@ -78,7 +78,7 @@ export default function Header() {
             className="ml-2 px-5 py-2 bg-[#c8860a] hover:bg-[#e09b10] text-white text-sm font-medium rounded-full transition-all duration-300 hover:shadow-lg hover:shadow-[#c8860a]/30 cursor-pointer"
             style={{ fontFamily: "var(--font-inter), system-ui, sans-serif" }}
           >
-            Scrivimi
+            Contattami
           </button>
         </nav>
 
@@ -128,7 +128,7 @@ export default function Header() {
             className="mt-2 mx-3 py-3 bg-[#c8860a] hover:bg-[#e09b10] text-white font-medium rounded-full transition-colors duration-200 cursor-pointer"
             style={{ fontFamily: "var(--font-inter), system-ui, sans-serif" }}
           >
-            Scrivimi
+            Contattami
           </button>
         </nav>
       </div>

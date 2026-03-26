@@ -190,7 +190,7 @@ export default function Servizi() {
           className="text-center text-[#f5f0e8]/45 text-sm mt-12"
           style={{ fontFamily: "var(--font-inter), system-ui, sans-serif" }}
         >
-          Tutti i percorsi possono essere personalizzati. Scrivimi per parlarne.
+          Tutti i percorsi possono essere personalizzati. Contattami per parlarne.
         </p>
       </div>
     </section>
