@@ -12,12 +12,13 @@
     "deploy": "npm run pages:build && wrangler pages deploy"
   },
   "dependencies": {
-    "next": "^16.2.1",
+    "next": "^15.2.4",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
     "@cloudflare/next-on-pages": "^1.13.12",
+    "@eslint/eslintrc": "^3.3.5",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^25.5.0",
     "@types/react": "^19",
@@ -27,6 +28,6 @@
     "postcss": "^8",
     "tailwindcss": "^4",
     "typescript": "^6.0.2",
-    "vercel": "^50.37.0"
+    "vercel": "^47.0.4"
   }
 }
